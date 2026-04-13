@@ -1,0 +1,66 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "KeyShortcuts-arm64-apple-macosx-release.exe": ["<KeyShortcuts-arm64-apple-macosx-release.exe>"]
+  "KeyShortcuts-arm64-apple-macosx-release.module": ["<KeyShortcuts-arm64-apple-macosx-release.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<KeyShortcuts-arm64-apple-macosx-release.exe>","<KeyShortcuts-arm64-apple-macosx-release.module>"]
+  "test": ["<KeyShortcuts-arm64-apple-macosx-release.exe>","<KeyShortcuts-arm64-apple-macosx-release.module>"]
+default: "main"
+nodes:
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/AppDelegate.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/GlobalKeyMonitor.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/OverlayWindowController.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/PreferencesView.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/Settings.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/ShortcutReader.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/ShortcutsOverlayView.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/main.swift"]
+    outputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/sources"]
+    description: "Write auxiliary file /Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/sources"
+
+  "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.swift.o"]
+    outputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.product/Objects.LinkFileList"
+
+  "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<KeyShortcuts-arm64-apple-macosx-release.exe>":
+    tool: phony
+    inputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts"]
+    outputs: ["<KeyShortcuts-arm64-apple-macosx-release.exe>"]
+
+  "<KeyShortcuts-arm64-apple-macosx-release.module>":
+    tool: phony
+    inputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/Modules/KeyShortcuts.swiftmodule"]
+    outputs: ["<KeyShortcuts-arm64-apple-macosx-release.module>"]
+
+  "C.KeyShortcuts-arm64-apple-macosx-release.exe":
+    tool: shell
+    inputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.product/Objects.LinkFileList"]
+    outputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts"]
+    description: "Linking ./.build/arm64-apple-macosx/release/KeyShortcuts"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release","-o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts","-module-name","KeyShortcuts","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-dead_strip","-Xlinker","-alias","-Xlinker","_KeyShortcuts_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx13.0","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.KeyShortcuts-arm64-apple-macosx-release.module":
+    tool: shell
+    inputs: ["/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/AppDelegate.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/GlobalKeyMonitor.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/OverlayWindowController.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/PreferencesView.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/Settings.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/ShortcutReader.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/ShortcutsOverlayView.swift","/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/main.swift","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/sources"]
+    outputs: ["/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.swift.o","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/Modules/KeyShortcuts.swiftmodule"]
+    description: "Compiling Swift Module 'KeyShortcuts' (8 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","KeyShortcuts","-emit-dependencies","-emit-module","-emit-module-path","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/Modules/KeyShortcuts.swiftmodule","-output-file-map","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/output-file-map.json","-whole-module-optimization","-num-threads","8","-c","@/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/sources","-I","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/Modules","-target","arm64-apple-macosx13.0","-whole-module-optimization","-num-threads","8","-serialize-diagnostics","-O","-j8","-DSWIFT_PACKAGE","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","KeyShortcuts_main","-swift-version","5","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","keyshortcuts"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/","/Users/vladkovtunovych/KeyShortcuts/Package.swift","/Users/vladkovtunovych/KeyShortcuts/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

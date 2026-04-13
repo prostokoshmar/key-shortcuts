@@ -1,0 +1,55 @@
+{
+  "": {
+    "dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/KeyShortcuts.d",
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/KeyShortcuts.o",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/primary.swiftdeps"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/AppDelegate.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/AppDelegate.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/GlobalKeyMonitor.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/GlobalKeyMonitor.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/OverlayWindowController.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/OverlayWindowController.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/PreferencesView.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/PreferencesView.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/Settings.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/Settings.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/ShortcutReader.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutReader.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/ShortcutsOverlayView.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/ShortcutsOverlayView.dia"
+  },
+  "/Users/vladkovtunovych/KeyShortcuts/Sources/KeyShortcuts/main.swift": {
+    "object": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.swift.o",
+    "swiftmodule": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.swiftdeps",
+    "diagnostics": "/Users/vladkovtunovych/KeyShortcuts/.build/arm64-apple-macosx/release/KeyShortcuts.build/main.dia"
+  }
+}
